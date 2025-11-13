@@ -1,0 +1,42 @@
+# ProjectNebula
+
+## Recommended repository setup
+
+### [Settings](https://github.com/cubuspl42/ProjectNebula/settings)
+
+#### [Pull Requests](https://github.com/cubuspl42/ProjectNebula/settings#merge-button-settings)
+
+- Allow merge commits: **No** (default: **Yes**)
+- Allow squash merging: **No** (default: **Yes**)
+- Allow rebase merging: **Yes** (default)
+- Allow auto-merge: **Yes** (default: **No**)
+- Automatically delete head branches: **Yes** (default: **No**)
+
+### [Rulesets](https://github.com/cubuspl42/ProjectNebula/settings/rules)
+
+[Create a new branch ruleset](https://github.com/cubuspl42/ProjectNebula/settings/rules/new?target=branch&enforcement=enabled)
+
+(remember to press "Create" when you're done)
+
+#### Main branch ruleset
+
+- Ruleset Name: `main`
+- Enforcement status: **Active**
+- Bypass list: (empty)
+- Target branches:
+  - **Default** (_Include default branch_)
+
+##### Rules
+ 
+###### Branch rules
+
+- Require linear history: **Yes** (default: **No**)
+- Require a pull request before merging: **Yes** (default: **No**)
+  - Allowed merge methods: **Rebase** (default: **Rebase, Merge, Squash**)
+- Require status checks to pass: **Yes**
+  - Status checks that are required:
+    - `test`
+
+## License
+
+Currently, this project has [no license](https://choosealicense.com/no-permission/).
